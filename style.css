@@ -1,0 +1,16 @@
+div{background-color: rgb(247, 102, 124);
+}
+ul>li{ display: inline; 
+
+
+}
+.navbar-layout{
+margin: right;
+position: fixed;
+top: 0px;
+z-index: 1;
+width: 100%;
+color: white;
+font-size: 15px;
+padding: 15px;
+}
